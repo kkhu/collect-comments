@@ -1,0 +1,11 @@
+
+
+下面是yutube读取各属性的选择器
+
+- 视频标题: #above-the-fold #title yt-formatted-string
+- 视频日期: #above-the-fold #bottom-row #info span:nth-child(3)
+- 评论作者: ytd-comments[id="comments"] div[id="contents"] ytd-comment-thread-renderer #author-text span
+- 评论内容: ytd-comments[id="comments"] div[id="contents"] ytd-comment-thread-renderer #content-text span
+- 评论时间: ytd-comments[id="comments"] div[id="contents"] ytd-comment-thread-renderer #published-time-text a
+- 评论点赞: ytd-comments[id="comments"] div[id="contents"] ytd-comment-thread-renderer #vote-count-middle
+

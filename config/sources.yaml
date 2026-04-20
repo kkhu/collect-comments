@@ -1,0 +1,16 @@
+# 爬取源列表配置
+# 在此配置要爬取的URL列表，每个配置项可以覆盖全局默认参数
+
+sources:
+  # 示例1: YouTube视频
+  - url: "https://www.youtube.com/watch?v=DmFdxaLgD70"
+    max_comments: 5
+    enabled: true
+
+# 全局默认配置（可被单个源覆盖）
+defaults:
+  max_comments: 100
+  timeout: 30
+  delay: 2
+  headless: true
+  proxy: null
